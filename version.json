@@ -1,11 +1,11 @@
 {
-  "version": "2.2.39",
-  "url": "https://github.com/amiramir1793258-hash/odrel-pro-releases/releases/download/v2.2.39/OdrelAccountingPro_SCF_Elite_v2.2.39_Setup.exe",
-  "sha256": "b0941c91fcde52cd0851e1c969c6b3c3ca05a8614867d568bbe70f7177b09544",
-  "signature": "6bb43124d9dd2be37590b998727d6297303f4d365e4d44a814877d4ff3407871b1f92aa05d65d0d6baf24a20798bace5f3c840b088bfd07ac7129a3a5344650f",
-  "notes": "• إصدار أودرل للمحاسبة برو المحدّث 2.2.39.\n• تحسينات وتحديثات شاملة في الأداء واستقرار النظام والمزامنة.\n• تحديثات دورية متوافقة مع المعايير المحاسبية SCF.",
-  "notes_fr": "Mise a jour Odrel Accounting Pro v2.2.39",
-  "notes_en": "• Odrel Accounting Pro updated release 2.2.39.\n• Comprehensive performance, stability and synchronization enhancements.\n• Full compliance with official SCF accounting standards.",
+  "version": "2.2.40",
+  "url": "https://github.com/amiramir1793258-hash/odrel-pro-releases/releases/download/v2.2.40/OdrelAccountingPro_v2.2.40_Patch.exe",
+  "sha256": "3c431b508f1772291fa5e199ac7e3e995d6a3ea885ab785cf1a2a75287389992",
+  "signature": "55a4d86c80552e47a4dc0956e1679227db48e6bc3ce11c8a45bfde9f2e1e0014feecf332a7bf613c82aaa082ded31ee27bc73a3ef7d28e86653045901c29c201",
+  "notes": "• إصدار أودرل للمحاسبة برو المحدّث 2.2.40.\n• تحسينات وتحديثات شاملة في الأداء واستقرار النظام والمزامنة.\n• تحديثات دورية متوافقة مع المعايير المحاسبية SCF.",
+  "notes_fr": "Mise a jour Odrel Accounting Pro v2.2.40",
+  "notes_en": "• Odrel Accounting Pro updated release 2.2.40.\n• Comprehensive performance, stability and synchronization enhancements.\n• Full compliance with official SCF accounting standards.",
   "mandatory": false,
   "min_schema": 0
 }
