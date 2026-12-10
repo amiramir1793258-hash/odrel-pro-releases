@@ -1,11 +1,11 @@
 {
-  "version": "2.2.80",
-  "url": "https://github.com/amiramir1793258-hash/odrel-pro-releases/releases/download/v2.2.80/OdrelAccountingPro_SCF_Elite_v2.2.80_Setup.exe",
-  "sha256": "f46509c934ca398247817581e75c635e1d7562e52ce60f7fc22ff32cca21fb72",
-  "signature": "2a16ebf3b4f6dfe1993103f640e62262cbef70ac7ea4cccd45c9e98c6241ffbbaf883076e95f7d270af7e49bf55b85ee216f99c4615510364af0f9672e5da604",
+  "version": "2.2.81",
+  "url": "https://github.com/amiramir1793258-hash/odrel-pro-releases/releases/download/v2.2.81/OdrelAccountingPro_SCF_Elite_v2.2.81_Setup.exe",
+  "sha256": "ed24e559f070f1a730810ef99bdea89b7d4bd30da5556d3b10c8d90ae93aec67",
+  "signature": "61960702dbc5905b8eb7466e3c4b4fdbd1f871059a2b8ddcb93332838ccc6a9bfa1ec463515e5d083df788b55a9e44fb97386f46e5faba135a3830bf0509e808",
   "notes": "تحسينات في المعالجة الفائقة، ضغط الملفات، والقفل التلقائي",
-  "notes_fr": "Mise a jour Odrel Accounting Pro v2.2.80",
-  "notes_en": "• Odrel Accounting Pro updated release 2.2.80.\n• Comprehensive performance, stability and synchronization enhancements.\n• Full compliance with official SCF accounting standards.",
+  "notes_fr": "Mise a jour Odrel Accounting Pro v2.2.81",
+  "notes_en": "• Odrel Accounting Pro updated release 2.2.81.\n• Comprehensive performance, stability and synchronization enhancements.\n• Full compliance with official SCF accounting standards.",
   "mandatory": false,
   "min_schema": 0
 }
