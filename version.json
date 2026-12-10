@@ -1,11 +1,11 @@
 {
-  "version": "2.2.84",
-  "url": "https://github.com/amiramir1793258-hash/odrel-pro-releases/releases/download/v2.2.84/OdrelAccountingPro_v2.2.84_Patch.exe",
-  "sha256": "5a243d76b5779f6c763cebe2d8e0a3a23b4cf63b4077b9150efaa4a13d5b0c62",
-  "signature": "c037baee8db6771e530fa6d715c9f8207d61e4db391bd1418c5d589b418f557176a4a4aad2c8745f695d76b033b90bad0bae224fc03e2c3e5ff682c7a152a600",
-  "notes": "تحسينات في المعالجة الفائقة، ضغط الملفات، والقفل التلقائي",
-  "notes_fr": "Mise a jour Odrel Accounting Pro v2.2.84",
-  "notes_en": "• Odrel Accounting Pro updated release 2.2.84.\n• Comprehensive performance, stability and synchronization enhancements.\n• Full compliance with official SCF accounting standards.",
+  "version": "2.2.85",
+  "url": "https://github.com/amiramir1793258-hash/odrel-pro-releases/releases/download/v2.2.85/OdrelAccountingPro_SCF_Elite_v2.2.85_Setup.exe",
+  "sha256": "ed37025afb9e16f54ba5bed9cd0715902c03780fdcbd1e739c400559bf8a54b8",
+  "signature": "6924f1f37f283940e80e85a1e0b6668a3b7d3c590e8de071fe1d81feac6a31a4b7602575ab6ea82d22a81a6ebe6a0b14739bab5a643837185f889ad4a18a6c0a",
+  "notes": "تحسينات وتصحيحات G50 والفوترة والبحث الفوري",
+  "notes_fr": "Mise a jour Odrel Accounting Pro v2.2.85",
+  "notes_en": "• Odrel Accounting Pro updated release 2.2.85.\n• Comprehensive performance, stability and synchronization enhancements.\n• Full compliance with official SCF accounting standards.",
   "mandatory": false,
   "min_schema": 0
 }
